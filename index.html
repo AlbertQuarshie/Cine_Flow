@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CineFlow Creator Registration</title>
+  </head>
+  <body>
+    <header>
+      <h1>Join the CineFlow Creator Program</h1>
+      <link rel="stylesheet" href="styles.css" />
+    </header>
+
+    <main>
+      <section id="promo">
+        <h2>Welcome Video</h2>
+        <iframe
+          src="https://youtube.com/embed/ZwsEb9ou4D4"
+          width="600"
+          height="400"
+          frameborder="1"
+        >
+        </iframe>
+      </section>
+
+      <section id="registration">
+        <form
+          action="/submit-registration"
+          method="POST"
+          enctype="multipart/form-data"
+        >
+          <fieldset>
+            <legend style="font-size: 1.2;"><strong>Personal Information</strong></legend>
+            <label for="name">Full Name:</label>
+            <input type="text" required placeholder="John Doe" />
+            <label for="email">Email:</label>
+            <input type="email" required placeholder="example@mail.com" />
+            <br /><br />
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username"pattern="^\S*$" title="Username cannot contain any spaces">
+            <label for="password">Password:</label>
+            <input type="password" minlength="6" />
+
+            <br /><br />
+            <label for="telephone">Telephone Number:</label>
+            <input type="tel" maxlength="10">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" min="01-01-2008" required />
+          </fieldset>
+
+          <fieldset>
+            <legend ><strong>Channel Details </strong></legend>
+            <label for="volume" name="volume"id="volume">Weekly Upload Volume</label>
+            <input type="range" min="0" max="10" />
+            <label for="fileToUpload">Profile Photo:</label>
+            <input
+              type="file"
+              name="fileToUpload"
+              id="fileToUpload"
+              accept="image/*"
+            />
+            <br /><br />
+            <label for="checkbox" name="genre" id="genre"
+              >Content Genres:</label
+            >
+            <label for="checkbox" name="Tech" id="Genre">Tech</label>
+            <input type="checkbox" />
+            <label for="checkbox" name="Fashion" id="Genre">Fashion</label>
+            <input type="checkbox" />
+            <label for="checkbox" name="Sports" id="Genre">Sports</label>
+            <input type="checkbox" />
+            <label for="checkbox" name="Music" id="Genre">Music</label>
+            <input type="checkbox" />
+            <label for="checkbox" name="Entertainment" id="Genre"
+              >Entertainment</label
+            >
+            <input type="checkbox" />
+            <label for="checkbox" name="Religion" id="Genre">Religion</label>
+            <input type="checkbox" />
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit">Register Account</button>
+            <button type="reset">Clear Form</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <h2>Contact Us</h2>
+      <p>Via these networks!</p>
+      <a href="https://www.instagram.com/">Instagram</a>
+      <a href="https://www.facebook.com/">Facebook</a>
+    </footer>
+  </body>
+</html>
